@@ -1,0 +1,44 @@
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f9;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: #0c1c2c;
+  color: white;
+}
+.nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+.hero {
+  height: 80vh;
+  background: #0c1c2c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+.section {
+  padding: 60px 50px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.button {
+  padding: 10px 20px;
+  background: #f9c74f;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
