@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tega-full-website.vercel.app/sitemap.xml
